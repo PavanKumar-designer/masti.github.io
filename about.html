@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About — Pavan Kumar</title>
+  <meta name="description" content="Pavan Kumar is an industrial designer working at the intersection of material honesty and considered form.">
+
+  <link rel="stylesheet" href="/css/main.css">
+  <link rel="stylesheet" href="/css/about.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav id="nav" class="nav-light-scrolled">
+    <a href="/" class="nav-brand">Pavan Kumar</a>
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-hidden="true">
+    <label for="nav-toggle" class="nav-toggle-label" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </label>
+    <div class="nav-links">
+      <a href="/#work">Work</a>
+      <a href="/about.html">About</a>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- Hero -->
+    <header id="about-hero">
+      <p class="about-eyebrow">Industrial Designer</p>
+      <h1 class="about-name">Pavan<br>Kumar</h1>
+      <p class="about-title">Designing objects that age with honesty.</p>
+    </header>
+
+    <!-- Body -->
+    <section id="about-body">
+
+      <p class="about-intro">
+        I design physical products — things you can hold, wear, fill, and carry. My practice sits at the intersection of material research and considered form, always asking what an object owes the person who uses it.
+      </p>
+
+      <p class="about-bio">
+        I approach every project by studying the object it is trying to replace, or the need it is trying to address, before drawing a single line. The question is never "how should this look" but "how should this behave over time." An object that ages honestly is more beautiful at ten years than at ten minutes.
+      </p>
+
+      <p class="about-bio">
+        My work draws from materials science, traditional craft, and the functional discipline of industrial manufacturing. I prototype in steel, resin, wood, and rubber — whatever teaches the most about the idea fastest. The shop floor is as important as the studio.
+      </p>
+
+      <p class="about-bio">
+        Previously: material research at a precision manufacturing studio in Bangalore, product development with a European heritage goods brand, and three years of independent practice focused on everyday carry objects.
+      </p>
+
+      <!-- Disciplines -->
+      <p class="disciplines-label">Disciplines</p>
+      <ul class="disciplines-list">
+        <li>Product Design</li>
+        <li>Material Research</li>
+        <li>Prototype Development</li>
+        <li>Form Studies</li>
+        <li>Speculative Design</li>
+        <li>Design for Manufacturing</li>
+      </ul>
+
+      <!-- Contact -->
+      <div class="contact-section">
+        <p class="contact-label">Get in touch</p>
+        <a href="mailto:hello@pavankumar.design" class="contact-email">
+          hello@pavankumar.design
+        </a>
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <span class="footer-copy">© 2024 Pavan Kumar</span>
+    <nav class="footer-links" aria-label="Footer navigation">
+      <a href="/#work">Work</a>
+      <a href="mailto:hello@pavankumar.design">Contact</a>
+    </nav>
+  </footer>
+
+  <script>
+    // Light nav stays on about page (no dark hero)
+    const nav = document.getElementById('nav');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 10) {
+        nav.classList.add('nav-light-scrolled');
+      }
+    });
+  </script>
+
+</body>
+</html>
